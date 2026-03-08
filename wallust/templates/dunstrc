@@ -1,0 +1,56 @@
+[global]
+ ### Display & Position ###
+    font = Monospace 11
+    width = 300
+    height = (0, 300)
+    ignore_dbusclose = true
+    # In ~/.config/dunst/dunstrc
+    browser = /usr/bin/xdg-open
+
+    mouse_left_click =  do_action, close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_current
+    # Position: Centered at the top with a tiny 2px margin
+    origin = top-center
+    offset = (0, 2)
+    alignment = center
+
+    # PADDING FIX: Remove ghost icon space to ensure true centering
+    #padding = 10
+    #horizontal_padding = 10
+    min_icon_size = 32
+    max_icon_size = 64
+
+    ### Separation & Gaps ###
+    gap_size = 8
+    separator_height = 0
+
+    ### Borders & Style ###
+    frame_width = 1
+    corner_radius = 12
+
+    # Progress Bar & Colors
+    highlight = "{{color10}}"
+    separator_color = frame
+
+    ### High Contrast Text Formatting ###
+    # Summary (Cyan/color6) and Body (Pink/color5)
+    format = "<b><span foreground='{{color3}}'>%s</span></b>\n<span foreground='{{color6}}'>%b</span>"
+
+[low]
+    background = "{{background}}"
+    foreground = "{{foreground}}"
+    frame_color = "{{color8}}"
+    timeout = 5
+
+[normal]
+    background = "{{background}}"
+    foreground = "{{foreground}}"
+    frame_color = "{{color4}}"
+    timeout = 6
+
+[critical]
+    background = "{{background}}"
+    foreground = "{{color1}}"
+    frame_color = "{{color1}}"
+    timeout = 7
